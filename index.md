@@ -50,7 +50,7 @@ This observational country-level analysis cannot establish causation or individu
 
 ### Feedback applied
 
-Practice 09 instructor feedback led to clearer source and license attribution, association-based interpretation, and use of the live GitHub Pages URL for submission. A classmate reviewing this portfolio said the research question and limitations were clear, and suggested making my Quality Reviewer contribution more specific, connecting the three charts, and removing future-tense submission notes. I added the quality-review paragraph and the chart bridge above, and revised this section to describe completed work. The peer-feedback revision is documented in [commit 12121f3](https://github.com/honganhnguyen18/semester-project-portfolio/commit/12121f342cfbaf21d6fa0ad6c3cdd03ca2f15877).
+Practice 09 instructor feedback led to clearer source and license attribution, association-based interpretation, and use of the live GitHub Pages URL for submission. A classmate reviewing this portfolio said the research question and limitations were clear, and suggested making my Quality Reviewer contribution more specific, connecting the three charts, and removing future-tense submission notes. I added the quality-review paragraph and the chart bridge above, and revised this section to describe completed work. The peer-feedback revision is documented in [commit 12121f3](https://github.com/honganhnguyen18/semester-project-portfolio/commit/12121f342cfbaf21d6fa0ad6c3cdd03ca2f15877). The personal repository and portfolio-link update is documented in [commit 8206820](https://github.com/honganhnguyen18/semester-project-portfolio/commit/8206820).
 
 ## Bonus assignment work
 
