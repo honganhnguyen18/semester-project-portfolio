@@ -52,4 +52,16 @@ This observational country-level analysis cannot establish causation or individu
 
 Practice 09 instructor feedback led to clearer source and license attribution, association-based interpretation, and use of the live GitHub Pages URL for submission. A classmate reviewing this portfolio said the research question and limitations were clear, and suggested making my Quality Reviewer contribution more specific, connecting the three charts, and removing future-tense submission notes. I added the quality-review paragraph and the chart bridge above, and revised this section to describe completed work. The peer-feedback revision is documented in [commit 12121f3](https://github.com/honganhnguyen18/semester-project-portfolio/commit/12121f342cfbaf21d6fa0ad6c3cdd03ca2f15877).
 
+## Bonus assignment work
+
+These guided course exercises are separate from the semester project. The repositories show selected code from my submitted work, with the original course prompts and saved outputs omitted. Each README names the provider of the exercise and data.
+
+### Assignment 01: King County housing analysis
+
+I cleaned missing values, explored relationships between property features and prices, and compared linear and Ridge regression models. [Repository and run instructions](https://github.com/honganhnguyen18/cisc7204-assignment-01) · [Selected analysis notebook](https://github.com/honganhnguyen18/cisc7204-assignment-01/blob/main/analysis.ipynb)
+
+### Assignment 02: Automobile sales visualizations
+
+I used Pandas, Matplotlib, Seaborn, and Folium to explore sales patterns across recession periods, vehicle types, advertising, consumer confidence, and unemployment. [Repository and run instructions](https://github.com/honganhnguyen18/cisc7204-assignment-02) · [Selected visualization notebook](https://github.com/honganhnguyen18/cisc7204-assignment-02/blob/main/analysis.ipynb)
+
 [GitHub profile](https://github.com/honganhnguyen18)
