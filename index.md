@@ -26,19 +26,19 @@ The team analyzed five benchmark years, annual Pearson and Spearman correlations
 
 **Five benchmark years.** Countries with similar GDP per capita can have different obesity prevalence.
 
-![Five benchmark-year scatterplots of GDP per capita and adult obesity prevalence](https://raw.githubusercontent.com/WONGMEIKEIMiki/CISC7204-Class-B-Team-04-Final-Project/main/figures/fig1_benchmark_scatter.png)
+![Five benchmark-year scatterplots of GDP per capita and adult obesity prevalence](https://raw.githubusercontent.com/honganhnguyen18/cisc7204-semester-project/main/figures/fig1_benchmark_scatter.png)
 
 **Association over time.** Pearson and Spearman correlations remain positive and generally decline.
 
-![Annual Pearson and Spearman correlations between GDP per capita and adult obesity prevalence](https://raw.githubusercontent.com/WONGMEIKEIMiki/CISC7204-Class-B-Team-04-Final-Project/main/figures/fig2_annual_correlation.png)
+![Annual Pearson and Spearman correlations between GDP per capita and adult obesity prevalence](https://raw.githubusercontent.com/honganhnguyen18/cisc7204-semester-project/main/figures/fig2_annual_correlation.png)
 
 **Regional trends.** Median obesity prevalence increases across all six regions.
 
-![Regional median adult obesity prevalence from 1990 to 2024](https://raw.githubusercontent.com/WONGMEIKEIMiki/CISC7204-Class-B-Team-04-Final-Project/main/figures/fig3_regional_median_obesity.png)
+![Regional median adult obesity prevalence from 1990 to 2024](https://raw.githubusercontent.com/honganhnguyen18/cisc7204-semester-project/main/figures/fig3_regional_median_obesity.png)
 
 **How the charts fit together:** The scatterplots compare countries at selected points in time, the correlation chart tracks how the pooled cross-country association changes, and the regional chart shows that obesity prevalence can rise in every region even as that pooled association weakens. These are different summaries of the same broad pattern; the charts alone do not establish why the association changed.
 
-[Read the team's full project repository, notebook, data codebook, requirements, and run instructions](https://github.com/WONGMEIKEIMiki/CISC7204-Class-B-Team-04-Final-Project) · [Watch the team demo](https://youtu.be/oDzsbP5Y5Gg)
+[Read my public portfolio copy of the Team 04 project repository, notebook, data codebook, requirements, and run instructions](https://github.com/honganhnguyen18/cisc7204-semester-project) · [Watch the team demo](https://youtu.be/oDzsbP5Y5Gg)
 
 ### Data sources and reuse
 
