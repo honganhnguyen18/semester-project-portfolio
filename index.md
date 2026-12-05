@@ -58,10 +58,10 @@ These guided course exercises are separate from the semester project. The reposi
 
 ### Assignment 01: King County housing analysis
 
-I cleaned missing values, explored relationships between property features and prices, and compared linear and Ridge regression models. [Repository and run instructions](https://github.com/honganhnguyen18/cisc7204-assignment-01) · [Selected analysis notebook](https://github.com/honganhnguyen18/cisc7204-assignment-01/blob/main/analysis.ipynb)
+I cleaned missing values, explored relationships between property features and prices, and compared linear and Ridge regression models. The repository also documents my proposed role and preliminary figures for a paired Washington State EV adoption project; these are proposal artifacts rather than completed project findings. [Repository and run instructions](https://github.com/honganhnguyen18/cisc7204-assignment-01) · [Selected housing analysis notebook](https://github.com/honganhnguyen18/cisc7204-assignment-01/blob/main/analysis.ipynb) · [EV proposal figures](https://github.com/honganhnguyen18/cisc7204-assignment-01/tree/main/figures)
 
 ### Assignment 02: Automobile sales visualizations
 
-I used Pandas, Matplotlib, Seaborn, and Folium to explore sales patterns across recession periods, vehicle types, advertising, consumer confidence, and unemployment. [Repository and run instructions](https://github.com/honganhnguyen18/cisc7204-assignment-02) · [Selected visualization notebook](https://github.com/honganhnguyen18/cisc7204-assignment-02/blob/main/analysis.ipynb)
+I used Pandas, Matplotlib, Seaborn, and Folium to explore sales patterns across recession periods, vehicle types, advertising, consumer confidence, and unemployment, then built a Dash/Plotly dashboard with yearly and recession-period reports. [Repository and run instructions](https://github.com/honganhnguyen18/cisc7204-assignment-02) · [Part 01 visualization notebook](https://github.com/honganhnguyen18/cisc7204-assignment-02/blob/main/analysis.ipynb) · [Part 02 dashboard code](https://github.com/honganhnguyen18/cisc7204-assignment-02/blob/main/dashboard.py)
 
 [GitHub profile](https://github.com/honganhnguyen18)
